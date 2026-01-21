@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "RecoverPro",
+    "slug": "recovery-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.recoverpro.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow RecoverPro to access your camera to capture training photos.",
+        "NSPhotoLibraryUsageDescription": "Allow RecoverPro to access your photos to upload training images.",
+        "NSHealthShareUsageDescription": "Allow RecoverPro to read your health data from wearables.",
+        "NSHealthUpdateUsageDescription": "Allow RecoverPro to update your health data."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.recoverpro.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-image-picker"
+    ]
+  }
+}

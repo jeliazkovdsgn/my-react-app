@@ -1,106 +1,167 @@
-<p align="center">
-  <a href="https://next.gatsbyjs.org">
-    <img alt="Gatsby" src="https://www.gatsbyjs.org/monogram.svg" width="60" />
-  </a>
-</p>
-<h1 align="center">
-  Gatsby's default starter
-</h1>
+# RecoverPro - iOS Wearable Recovery App
 
-Kick off your project with this default boilerplate. This barebones starter ships with the main Gatsby configuration files you might need. 
+A comprehensive iOS app built with React Native and Expo that helps you recover, analyze data from your wearable, and optimize your workouts.
 
-_Have another more specific idea? You may want to check out our vibrant collection of [official and community-created starters](https://next.gatsbyjs.org/docs/gatsby-starters/)._
+## Features
 
-## 🚀 Quick start
+### Dashboard
+- **Recovery Score** - AI-powered recovery assessment based on wearable data
+- **Wearable Integration** - Connect with fitness trackers (Apple Watch, Garmin, etc.)
+- **Real-time Stats** - Heart rate, HRV, sleep, and activity metrics
+- **Daily Motivation** - Inspirational quotes to keep you motivated
 
-1.  **Install the Gatsby CLI.**
+### Recovery Tools
 
-    The Gatsby CLI helps you create new sites using Gatsby starters (like this one!)
+#### Breath Work
+- Box Breathing - Navy SEAL technique for stress reduction
+- 4-7-8 Breathing - Relaxation and sleep aid
+- Wim Hof Method - Energy and immune system boost
+- Alternate Nostril - Balance and focus
+- Energizing Breath - Quick wake-up technique
 
-    ```sh
-    # install the Gatsby CLI globally
-    npm install -g gatsby-cli
-    ```
+#### Meditation
+- Morning Mindfulness - Start your day with clarity
+- Body Scan Recovery - Release tension and promote healing
+- Pre-Workout Focus - Mental preparation for performance
+- Sleep Preparation - Wind down for restful sleep
+- Stress Relief - Release daily tension
+- Custom Timers - Set your own meditation duration
 
-2.  **Create a Gatsby site.**
+#### Stretching
+- Full Body Flow - Complete 20-minute routine
+- Post-Workout Recovery - Essential post-training stretches
+- Morning Mobility - Dynamic wake-up stretches
+- Deep Flexibility - Advanced flexibility training
+- Office Recovery - Quick stretches for desk workers
 
-    Use the Gatsby CLI to create a new site, specifying the default starter.
+#### Sleep Tracking
+- Sleep stage analysis (Deep, REM, Light, Awake)
+- Weekly sleep trends
+- Quality scoring
+- Bedtime reminders
+- Sleep improvement tips
 
-    ```sh
-    # create a new Gatsby site using the default starter
-    gatsby new my-default-starter
-    ```
+### Workout Features
 
-3.  **Start developing.**
+#### Training Photo Analysis
+- Upload or capture workout photos
+- AI-powered form analysis
+- Muscle group identification
+- Personalized improvement suggestions
+- Calorie and intensity estimation
 
-    Navigate into your new site’s directory and start it up.
+#### Workout Suggestions
+- Recovery-based recommendations
+- Personalized workout plans
+- Exercise tracking with progress
+- Adaptive intensity based on your data
 
-    ```sh
-    cd my-default-starter/
-    gatsby develop
-    ```
+#### Wearable Data
+- Heart rate monitoring and trends
+- HRV (Heart Rate Variability) tracking
+- Activity metrics (steps, calories, active minutes)
+- Body metrics (weight, body fat, muscle mass)
+- Training load analysis
 
-4.  **Open the source code and start editing!**
+### Profile & Settings
+- Achievement badges
+- Progress tracking
+- Device management
+- Notification preferences
+- Dark mode support
 
-    Your site is now running at `http://localhost:8000`!
-    
-    *Note: You'll also see a second link: `http://localhost:8000___graphql`. This is a tool you can use to experiment with querying your data. Learn more about using this tool in the [Gatsby tutorial](https://next.gatsbyjs.org/tutorial/part-five/#introducing-graphiql).*
-    
-    Open the the `my-default-starter` directory in your code editor of choice and edit `src/pages/index.js`. Save your changes and the browser will update in real time!
-    
-## 🧐 What's inside?
+## Tech Stack
 
-A quick look at the top-level files and directories you'll see in a Gatsby project.
+- **React Native** - Cross-platform mobile development
+- **Expo** - Development and build tooling
+- **React Navigation** - Screen navigation
+- **Expo Linear Gradient** - Beautiful gradient effects
+- **Expo Image Picker** - Photo upload functionality
+- **Expo Haptics** - Tactile feedback
+- **React Native SVG** - Vector graphics for charts
+- **React Native Reanimated** - Smooth animations
 
-    .
-    ├── node_modules
-    ├── src
-    ├── .gitignore
-    ├── .prettierrc
-    ├── gatsby-browser.js
-    ├── gatsby-config.js
-    ├── gatsby-node.js
-    ├── gatsby-ssr.js
-    ├── LICENSE
-    ├── package-lock.json
-    ├── package.json
-    ├── README.md
-    └── yarn.lock
+## Getting Started
 
-  1.  **`/node_modules`**: The directory where all of the modules of code that your project depends on (npm packages) are automatically installed.  
-  
-  2.  **`/src`**: This directory will contain all of the code related to what you will see on the front-end of your site (what you see in the browser), like your site header, or a page template. “Src” is a convention for “source code”.
-  
-  3.  **`.gitignore`**: This file tells git which files it should not track / not maintain a version history for.
-  
-  4.  **`.prettierrc`**: This is a configuration file for a tool called [Prettier](https://prettier.io/), which is a tool to help keep the formatting of your code consistent.
-  
-  5.  **`gatsby-browser.js`**: This file is where Gatsby expects to find any usage of the [Gatsby browser APIs](https://next.gatsbyjs.org/docs/browser-apis/) (if any). These allow customization/extension of default Gatsby settings affecting the browser.
-  
-  6.  **`gatsby-config.js`**: This is the main configuration file for a Gatsby site. This is where you can specify information about your site (metadata) like the site title and description, which Gatsby plugins you’d like to include, etc. (Check out the [config docs](https://next.gatsbyjs.org/docs/gatsby-config/) for more detail).
-  
-  7.  **`gatsby-node.js`**: This file is where Gatsby expects to find any usage of the [Gatsby node APIs](https://next.gatsbyjs.org/docs/node-apis/) (if any). These allow customization/extension of default Gatsby settings affecting pieces of the site build process.
-  
-  8.  **`gatsby-ssr.js`**: This file is where Gatsby expects to find any usage of the [Gatsby server-side rendering APIs](https://next.gatsbyjs.org/docs/ssr-apis/) (if any). These allow customization of default Gatsby settings affecting server-side rendering.
-  
-  9.  **`LICENSE`**: Gatsby is licensed under the MIT license.
-  
-  10.  **`package-lock.json`** (See `package.json` below, first). This is an automatically generated file based on the exact versions of your npm dependencies that were installed for your project. (You won’t change this file directly).
-  
-  11.  **`package.json`**: A manifest file for Node.js projects, which includes things like metadata (the project’s name, author, etc). This manifest is how npm knows which packages to install for your project.
-  
-  12.  **`README.md`**: A text file containing useful reference information about your project.
-  
-  13.  **`yarn.lock`**: [Yarn](https://yarnpkg.com/) is a package manager alternative to npm. You can use either yarn or npm, though all of the Gatsby docs reference npm.  This file serves essentially the same purpose as `package-lock.json`, just for a different package management system.
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+- Expo CLI
+- iOS Simulator or physical iOS device
 
-## 🎓 Learning Gatsby
+### Installation
 
-Looking for more guidance? Full documentation for Gatsby lives [on the website](https://next.gatsbyjs.org/). Here are some places to start:
+1. Install dependencies:
+```bash
+npm install
+```
 
--   **For most developers, we recommend starting with our [in-depth tutorial for creating a site with Gatsby](https://next.gatsbyjs.org/tutorial/).** It starts with zero assumptions about your level of ability and walks through every step of the process.
+2. Start the development server:
+```bash
+npm start
+```
 
--   **To dive straight into code samples head [to our documentation](https://next.gatsbyjs.org/docs/).** In particular, check out the “Guides”, API reference, and “Advanced Tutorials” sections in the sidebar.
+3. Run on iOS:
+```bash
+npm run ios
+```
 
-## 💫 Deploy
+### Project Structure
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/gatsbyjs/gatsby-starter-default)
+```
+src/
+├── components/          # Reusable UI components
+│   ├── Button.js
+│   ├── Card.js
+│   └── CircularProgress.js
+├── data/               # Mock data and exercise definitions
+│   ├── exercises.js
+│   ├── quotes.js
+│   └── wearableData.js
+├── screens/            # App screens
+│   ├── DashboardScreen.js
+│   ├── RecoveryScreen.js
+│   ├── WorkoutScreen.js
+│   ├── ProfileScreen.js
+│   ├── recovery/
+│   │   ├── BreathWorkScreen.js
+│   │   ├── MeditationScreen.js
+│   │   ├── StretchingScreen.js
+│   │   └── SleepScreen.js
+│   └── workout/
+│       ├── PhotoUploadScreen.js
+│       ├── WorkoutSuggestionsScreen.js
+│       └── WearableDataScreen.js
+└── utils/              # Utility functions and theme
+    └── theme.js
+```
+
+## Customization
+
+### Theme
+Edit `src/utils/theme.js` to customize:
+- Color palette
+- Typography
+- Spacing
+- Border radius
+- Shadows
+
+### Exercises & Quotes
+Edit files in `src/data/` to:
+- Add new breathing exercises
+- Add meditation sessions
+- Add stretching routines
+- Add motivational quotes
+
+## Future Enhancements
+
+- Real HealthKit integration
+- Apple Watch companion app
+- Social features and challenges
+- Workout history and analytics
+- AI-powered coaching
+- Integration with more wearable devices
+
+## License
+
+MIT License
